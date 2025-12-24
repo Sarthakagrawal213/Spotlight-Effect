@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-image:url(greek3.jpg) ;
+    
+    background-size: cover;
+    object-fit: cover;
+    cursor: none;
+    overflow: hidden;
+}
+
+#box{
+    position: absolute;
+    z-index: 10;
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(300px at 20px 20px, transparent ,black);
+}
+#box2{
+    position: absolute;
+    z-index: 9;
+    height: 100%;
+    width: 400px;
+    left: 10px;
+    background-image:url(boss.jpg) ;
+    background-size: cover;
+}
+#box3{
+    position: absolute;
+    z-index: 8;
+    height: 100%;
+    width: 400px;
+    left: 70%;
+    background-image:url(finalb.jpg) ;
+    background-size: cover;
+}
